@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "ReclaimYou",
+    "slug": "ReclaimYou",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F1923"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.reclaimyou.app",
+      "infoPlist": {
+        "UIBackgroundModes": []
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F1923"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.reclaimyou.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "description": "Addiction recovery companion - track sobriety, build new hobbies, resist urges, and compete with friends on your journey to a better you."
+  }
+}

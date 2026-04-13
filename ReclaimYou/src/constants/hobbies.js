@@ -1,0 +1,46 @@
+export const SUGGESTED_HOBBIES = [
+  { name: 'Reading', emoji: '\u{1F4DA}', category: 'mind' },
+  { name: 'Running', emoji: '\u{1F3C3}', category: 'fitness' },
+  { name: 'Drawing', emoji: '\u{1F3A8}', category: 'creative' },
+  { name: 'Cooking', emoji: '\u{1F373}', category: 'life-skill' },
+  { name: 'Meditation', emoji: '\u{1F9D8}', category: 'mind' },
+  { name: 'Guitar', emoji: '\u{1F3B8}', category: 'creative' },
+  { name: 'Gym', emoji: '\u{1F4AA}', category: 'fitness' },
+  { name: 'Journaling', emoji: '\u270D\uFE0F', category: 'mind' },
+  { name: 'Gardening', emoji: '\u{1F331}', category: 'life-skill' },
+  { name: 'Photography', emoji: '\u{1F4F7}', category: 'creative' },
+  { name: 'Cycling', emoji: '\u{1F6B4}', category: 'fitness' },
+  { name: 'Chess', emoji: '\u265E', category: 'mind' },
+  { name: 'Swimming', emoji: '\u{1F3CA}', category: 'fitness' },
+  { name: 'Coding', emoji: '\u{1F4BB}', category: 'life-skill' },
+  { name: 'Hiking', emoji: '\u26F0\uFE0F', category: 'fitness' },
+  { name: 'Yoga', emoji: '\u{1F9D8}', category: 'fitness' },
+  { name: 'Painting', emoji: '\u{1F58C}\uFE0F', category: 'creative' },
+  { name: 'Boxing', emoji: '\u{1F94A}', category: 'fitness' },
+  { name: 'Learning a Language', emoji: '\u{1F30D}', category: 'mind' },
+  { name: 'Volunteering', emoji: '\u{1F91D}', category: 'life-skill' },
+];
+
+export const MOTIVATIONAL_MESSAGES = [
+  "Every second counts. You're doing great.",
+  "One day at a time. You've got this.",
+  "Your strength is inspiring. Keep going.",
+  "The person you're becoming is worth the struggle.",
+  "Progress, not perfection.",
+  "You are stronger than your cravings.",
+  "Each day sober is a victory.",
+  "Your future self will thank you.",
+  "Recovery is not a race. Be patient with yourself.",
+  "You are rewriting your story, one day at a time.",
+];
+
+export const URGE_MESSAGES = [
+  "Stay strong. This urge will pass.",
+  "Breathe deeply. You are in control.",
+  "This feeling is temporary. Your progress is permanent.",
+  "Close your eyes. Picture who you want to be.",
+  "You've survived every urge before this one.",
+  "The craving lasts minutes. Your pride lasts forever.",
+  "Focus on your breathing. In... and out...",
+  "Think about how far you've come.",
+];
